@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/ceyx-azureus> a eco:WaterbirdSpecimen ;
+    dct:title "Azure Kingfisher" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/ceyx-azureus#taxon> .
